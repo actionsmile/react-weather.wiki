@@ -3,7 +3,7 @@ I just tried to learn something new for me. I developed apps using Actionscript,
 When I was visit [Redux](https://redux.js.org) site for the very first time, I was able to get an amazing inviting course from [Dan Abramov](https://egghead.io/instructors/dan-abramov). In his courses you'll get all information that you need to start learning redux+react. Thank you, Dan!
 
 One of teachers told me: If you want to learn something really strong, try to explain you need to learn to the others. Cause you'll find some deep information and aspects about your theme. In another case you'll never teach anyone.
-I'll try to make some more advanced tutorial, then Dan Abramov did. He teaches a very important basics, but I'll try to make intermediate level.
+I'll try to make some more advanced tutorial, than Dan Abramov did. He teaches a very important basics, but I'll try to make intermediate level.
 
 So… welcome! I hope, you guys, will enjoy!
 I'll be learning with you. But promise, that never will provide any unchecked information.
